@@ -4,4 +4,4 @@ This improve JDBC access for replace iBatis implementation in applications / Mej
 
 Using Java-API_Reflection Technology
 
-https://github.com/amuhlia/jdbc.amuhlia-.git
+https://github.com/amuhlia/jdbc.amuhlia-iBatisClonE.git
